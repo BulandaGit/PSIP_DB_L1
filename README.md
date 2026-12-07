@@ -15,3 +15,7 @@
 - Bartek - radomszczański
 - Michał - biłgorajski
 - Maciej - kutnowski
+
+## BULGIS
+
+[Kompilacja i uruchomienie aplikacji BULGIS](app/desktop/BULGIS/README.md)
